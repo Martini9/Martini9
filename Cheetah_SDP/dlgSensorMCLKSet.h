@@ -1,0 +1,1 @@
+BOOL CALLBACK SensorMCLKSetDlgProc(HWND hDlg, UINT msg, UINT wParam, LONG lParam);
